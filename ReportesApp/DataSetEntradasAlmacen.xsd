@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetEntradasAlmacen" targetNamespace="http://tempuri.org/DataSetEntradasAlmacen.xsd" xmlns:mstns="http://tempuri.org/DataSetEntradasAlmacen.xsd" xmlns="http://tempuri.org/DataSetEntradasAlmacen.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetEntradasAlmacen" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DataSetEntradasAlmacen" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetEntradasAlmacen">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="EntradasAlmacen" msprop:Generator_RowClassName="EntradasAlmacenRow" msprop:Generator_RowEvHandlerName="EntradasAlmacenRowChangeEventHandler" msprop:Generator_RowDeletedName="EntradasAlmacenRowDeleted" msprop:Generator_RowDeletingName="EntradasAlmacenRowDeleting" msprop:Generator_RowEvArgName="EntradasAlmacenRowChangeEvent" msprop:Generator_TablePropName="EntradasAlmacen" msprop:Generator_RowChangedName="EntradasAlmacenRowChanged" msprop:Generator_UserTableName="EntradasAlmacen" msprop:Generator_RowChangingName="EntradasAlmacenRowChanging" msprop:Generator_TableClassName="EntradasAlmacenDataTable" msprop:Generator_TableVarName="tableEntradasAlmacen">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="EntradaID" msprop:Generator_UserColumnName="EntradaID" msprop:Generator_ColumnPropNameInTable="EntradaIDColumn" msprop:Generator_ColumnPropNameInRow="EntradaID" msprop:Generator_ColumnVarNameInTable="columnEntradaID" type="xs:short" minOccurs="0" />
+              <xs:element name="FechaEntrada" msprop:Generator_UserColumnName="FechaEntrada" msprop:Generator_ColumnPropNameInTable="FechaEntradaColumn" msprop:Generator_ColumnPropNameInRow="FechaEntrada" msprop:Generator_ColumnVarNameInTable="columnFechaEntrada" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Usuario" msprop:Generator_UserColumnName="Usuario" msprop:Generator_ColumnPropNameInTable="UsuarioColumn" msprop:Generator_ColumnPropNameInRow="Usuario" msprop:Generator_ColumnVarNameInTable="columnUsuario" type="xs:string" minOccurs="0" />
+              <xs:element name="Articulo" msprop:Generator_UserColumnName="Articulo" msprop:Generator_ColumnPropNameInTable="ArticuloColumn" msprop:Generator_ColumnPropNameInRow="Articulo" msprop:Generator_ColumnVarNameInTable="columnArticulo" type="xs:string" minOccurs="0" />
+              <xs:element name="Cantidad" msprop:Generator_UserColumnName="Cantidad" msprop:Generator_ColumnPropNameInTable="CantidadColumn" msprop:Generator_ColumnPropNameInRow="Cantidad" msprop:Generator_ColumnVarNameInTable="columnCantidad" type="xs:int" minOccurs="0" />
+              <xs:element name="Lote" msprop:Generator_UserColumnName="Lote" msprop:Generator_ColumnPropNameInTable="LoteColumn" msprop:Generator_ColumnPropNameInRow="Lote" msprop:Generator_ColumnVarNameInTable="columnLote" type="xs:string" minOccurs="0" />
+              <xs:element name="Presentacion" msprop:Generator_UserColumnName="Presentacion" msprop:Generator_ColumnPropNameInTable="PresentacionColumn" msprop:Generator_ColumnPropNameInRow="Presentacion" msprop:Generator_ColumnVarNameInTable="columnPresentacion" type="xs:string" minOccurs="0" />
+              <xs:element name="FechaVencimiento" msprop:Generator_ColumnPropNameInRow="FechaVencimiento" msprop:Generator_ColumnPropNameInTable="FechaVencimientoColumn" msprop:Generator_ColumnVarNameInTable="columnFechaVencimiento" msprop:Generator_UserColumnName="FechaVencimiento" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

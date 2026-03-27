@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DsResumenEspecie" targetNamespace="http://tempuri.org/DsResumenEspecie.xsd" xmlns:mstns="http://tempuri.org/DsResumenEspecie.xsd" xmlns="http://tempuri.org/DsResumenEspecie.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DsResumenEspecie" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="DsResumenEspecie" msprop:Generator_DataSetName="DsResumenEspecie">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="ResumenEspecie" msprop:Generator_RowEvHandlerName="ResumenEspecieRowChangeEventHandler" msprop:Generator_RowDeletedName="ResumenEspecieRowDeleted" msprop:Generator_RowDeletingName="ResumenEspecieRowDeleting" msprop:Generator_RowEvArgName="ResumenEspecieRowChangeEvent" msprop:Generator_TablePropName="ResumenEspecie" msprop:Generator_RowChangedName="ResumenEspecieRowChanged" msprop:Generator_RowChangingName="ResumenEspecieRowChanging" msprop:Generator_TableClassName="ResumenEspecieDataTable" msprop:Generator_RowClassName="ResumenEspecieRow" msprop:Generator_TableVarName="tableResumenEspecie" msprop:Generator_UserTableName="ResumenEspecie">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Especie" msprop:Generator_ColumnPropNameInRow="Especie" msprop:Generator_ColumnPropNameInTable="EspecieColumn" msprop:Generator_ColumnVarNameInTable="columnEspecie" msprop:Generator_UserColumnName="Especie" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalVacunasAplicadas" msprop:Generator_ColumnPropNameInRow="TotalVacunasAplicadas" msprop:Generator_ColumnPropNameInTable="TotalVacunasAplicadasColumn" msprop:Generator_ColumnVarNameInTable="columnTotalVacunasAplicadas" msprop:Generator_UserColumnName="TotalVacunasAplicadas" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

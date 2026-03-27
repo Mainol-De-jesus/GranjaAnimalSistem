@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetSalidasAlmacen" targetNamespace="http://tempuri.org/DataSetSalidasAlmacen.xsd" xmlns:mstns="http://tempuri.org/DataSetSalidasAlmacen.xsd" xmlns="http://tempuri.org/DataSetSalidasAlmacen.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetSalidasAlmacen" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DataSetSalidasAlmacen" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetSalidasAlmacen">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="SalidasAlmacen" msprop:Generator_RowClassName="SalidasAlmacenRow" msprop:Generator_RowEvHandlerName="SalidasAlmacenRowChangeEventHandler" msprop:Generator_RowDeletedName="SalidasAlmacenRowDeleted" msprop:Generator_RowDeletingName="SalidasAlmacenRowDeleting" msprop:Generator_RowEvArgName="SalidasAlmacenRowChangeEvent" msprop:Generator_TablePropName="SalidasAlmacen" msprop:Generator_RowChangedName="SalidasAlmacenRowChanged" msprop:Generator_UserTableName="SalidasAlmacen" msprop:Generator_RowChangingName="SalidasAlmacenRowChanging" msprop:Generator_TableClassName="SalidasAlmacenDataTable" msprop:Generator_TableVarName="tableSalidasAlmacen">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="SalidaID" msprop:Generator_UserColumnName="SalidaID" msprop:Generator_ColumnPropNameInTable="SalidaIDColumn" msprop:Generator_ColumnPropNameInRow="SalidaID" msprop:Generator_ColumnVarNameInTable="columnSalidaID" type="xs:int" minOccurs="0" />
+              <xs:element name="FechaSalida" msprop:Generator_UserColumnName="FechaSalida" msprop:Generator_ColumnPropNameInTable="FechaSalidaColumn" msprop:Generator_ColumnPropNameInRow="FechaSalida" msprop:Generator_ColumnVarNameInTable="columnFechaSalida" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Usuario" msprop:Generator_UserColumnName="Usuario" msprop:Generator_ColumnPropNameInTable="UsuarioColumn" msprop:Generator_ColumnPropNameInRow="Usuario" msprop:Generator_ColumnVarNameInTable="columnUsuario" type="xs:string" minOccurs="0" />
+              <xs:element name="Articulo" msprop:Generator_UserColumnName="Articulo" msprop:Generator_ColumnPropNameInTable="ArticuloColumn" msprop:Generator_ColumnPropNameInRow="Articulo" msprop:Generator_ColumnVarNameInTable="columnArticulo" type="xs:string" minOccurs="0" />
+              <xs:element name="Cantidad" msprop:Generator_UserColumnName="Cantidad" msprop:Generator_ColumnPropNameInTable="CantidadColumn" msprop:Generator_ColumnPropNameInRow="Cantidad" msprop:Generator_ColumnVarNameInTable="columnCantidad" type="xs:int" minOccurs="0" />
+              <xs:element name="Presentacion" msprop:Generator_UserColumnName="Presentacion" msprop:Generator_ColumnPropNameInTable="PresentacionColumn" msprop:Generator_ColumnPropNameInRow="Presentacion" msprop:Generator_ColumnVarNameInTable="columnPresentacion" type="xs:string" minOccurs="0" />
+              <xs:element name="Lote" msprop:Generator_UserColumnName="Lote" msprop:Generator_ColumnPropNameInTable="LoteColumn" msprop:Generator_ColumnPropNameInRow="Lote" msprop:Generator_ColumnVarNameInTable="columnLote" type="xs:string" minOccurs="0" />
+              <xs:element name="NumOrden" msprop:Generator_UserColumnName="NumOrden" msprop:Generator_ColumnPropNameInTable="NumOrdenColumn" msprop:Generator_ColumnPropNameInRow="NumOrden" msprop:Generator_ColumnVarNameInTable="columnNumOrden" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

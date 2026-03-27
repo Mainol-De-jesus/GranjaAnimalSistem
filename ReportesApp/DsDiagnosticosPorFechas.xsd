@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DsDiagnosticosPorFechas" targetNamespace="http://tempuri.org/DsDiagnosticosPorFechas.xsd" xmlns:mstns="http://tempuri.org/DsDiagnosticosPorFechas.xsd" xmlns="http://tempuri.org/DsDiagnosticosPorFechas.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DsDiagnosticosPorFechas" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DsDiagnosticosPorFechas" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DsDiagnosticosPorFechas">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DiagnosticosPorFechas" msprop:Generator_RowClassName="DiagnosticosPorFechasRow" msprop:Generator_RowEvHandlerName="DiagnosticosPorFechasRowChangeEventHandler" msprop:Generator_RowDeletedName="DiagnosticosPorFechasRowDeleted" msprop:Generator_RowDeletingName="DiagnosticosPorFechasRowDeleting" msprop:Generator_RowEvArgName="DiagnosticosPorFechasRowChangeEvent" msprop:Generator_TablePropName="DiagnosticosPorFechas" msprop:Generator_RowChangedName="DiagnosticosPorFechasRowChanged" msprop:Generator_UserTableName="DiagnosticosPorFechas" msprop:Generator_RowChangingName="DiagnosticosPorFechasRowChanging" msprop:Generator_TableClassName="DiagnosticosPorFechasDataTable" msprop:Generator_TableVarName="tableDiagnosticosPorFechas">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="FechaDiagnostico" msprop:Generator_UserColumnName="FechaDiagnostico" msprop:Generator_ColumnPropNameInTable="FechaDiagnosticoColumn" msprop:Generator_ColumnPropNameInRow="FechaDiagnostico" msprop:Generator_ColumnVarNameInTable="columnFechaDiagnostico" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Especie" msprop:Generator_UserColumnName="Especie" msprop:Generator_ColumnPropNameInTable="EspecieColumn" msprop:Generator_ColumnPropNameInRow="Especie" msprop:Generator_ColumnVarNameInTable="columnEspecie" type="xs:string" minOccurs="0" />
+              <xs:element name="Raza" msprop:Generator_UserColumnName="Raza" msprop:Generator_ColumnPropNameInTable="RazaColumn" msprop:Generator_ColumnPropNameInRow="Raza" msprop:Generator_ColumnVarNameInTable="columnRaza" type="xs:string" minOccurs="0" />
+              <xs:element name="AnimalID" msprop:Generator_UserColumnName="AnimalID" msprop:Generator_ColumnPropNameInTable="AnimalIDColumn" msprop:Generator_ColumnPropNameInRow="AnimalID" msprop:Generator_ColumnVarNameInTable="columnAnimalID" type="xs:int" minOccurs="0" />
+              <xs:element name="NombreAnimal" msprop:Generator_UserColumnName="NombreAnimal" msprop:Generator_ColumnPropNameInTable="NombreAnimalColumn" msprop:Generator_ColumnPropNameInRow="NombreAnimal" msprop:Generator_ColumnVarNameInTable="columnNombreAnimal" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoDiagnostico" msprop:Generator_UserColumnName="TipoDiagnostico" msprop:Generator_ColumnPropNameInTable="TipoDiagnosticoColumn" msprop:Generator_ColumnPropNameInRow="TipoDiagnostico" msprop:Generator_ColumnVarNameInTable="columnTipoDiagnostico" type="xs:string" minOccurs="0" />
+              <xs:element name="CondicionAnimal" msprop:Generator_UserColumnName="CondicionAnimal" msprop:Generator_ColumnPropNameInTable="CondicionAnimalColumn" msprop:Generator_ColumnPropNameInRow="CondicionAnimal" msprop:Generator_ColumnVarNameInTable="columnCondicionAnimal" type="xs:string" minOccurs="0" />
+              <xs:element name="EnfermedadDetectada" msprop:Generator_UserColumnName="EnfermedadDetectada" msprop:Generator_ColumnPropNameInTable="EnfermedadDetectadaColumn" msprop:Generator_ColumnPropNameInRow="EnfermedadDetectada" msprop:Generator_ColumnVarNameInTable="columnEnfermedadDetectada" type="xs:string" minOccurs="0" />
+              <xs:element name="UsuarioDiagnostico" msprop:Generator_UserColumnName="UsuarioDiagnostico" msprop:Generator_ColumnPropNameInTable="UsuarioDiagnosticoColumn" msprop:Generator_ColumnPropNameInRow="UsuarioDiagnostico" msprop:Generator_ColumnVarNameInTable="columnUsuarioDiagnostico" type="xs:string" minOccurs="0" />
+              <xs:element name="DescripcionDetalle" msprop:Generator_UserColumnName="DescripcionDetalle" msprop:Generator_ColumnPropNameInTable="DescripcionDetalleColumn" msprop:Generator_ColumnPropNameInRow="DescripcionDetalle" msprop:Generator_ColumnVarNameInTable="columnDescripcionDetalle" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ConfiguracionEmpresaDataTable" msprop:Generator_RowEvHandlerName="ConfiguracionEmpresaDataTableRowChangeEventHandler" msprop:Generator_RowDeletedName="ConfiguracionEmpresaDataTableRowDeleted" msprop:Generator_RowDeletingName="ConfiguracionEmpresaDataTableRowDeleting" msprop:Generator_RowEvArgName="ConfiguracionEmpresaDataTableRowChangeEvent" msprop:Generator_TablePropName="ConfiguracionEmpresaDataTable" msprop:Generator_RowChangedName="ConfiguracionEmpresaDataTableRowChanged" msprop:Generator_RowChangingName="ConfiguracionEmpresaDataTableRowChanging" msprop:Generator_TableClassName="ConfiguracionEmpresaDataTableDataTable" msprop:Generator_RowClassName="ConfiguracionEmpresaDataTableRow" msprop:Generator_TableVarName="tableConfiguracionEmpresaDataTable" msprop:Generator_UserTableName="ConfiguracionEmpresaDataTable">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Logo" msprop:Generator_ColumnPropNameInRow="Logo" msprop:Generator_ColumnPropNameInTable="LogoColumn" msprop:Generator_ColumnVarNameInTable="columnLogo" msprop:Generator_UserColumnName="Logo" type="xs:base64Binary" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

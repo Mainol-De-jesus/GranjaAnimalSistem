@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DsCatalogoVacunas" targetNamespace="http://tempuri.org/DsCatalogoVacunas.xsd" xmlns:mstns="http://tempuri.org/DsCatalogoVacunas.xsd" xmlns="http://tempuri.org/DsCatalogoVacunas.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DsCatalogoVacunas" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DsCatalogoVacunas" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DsCatalogoVacunas">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="CatalogoVacunas" msprop:Generator_RowClassName="CatalogoVacunasRow" msprop:Generator_RowEvHandlerName="CatalogoVacunasRowChangeEventHandler" msprop:Generator_RowDeletedName="CatalogoVacunasRowDeleted" msprop:Generator_RowDeletingName="CatalogoVacunasRowDeleting" msprop:Generator_RowEvArgName="CatalogoVacunasRowChangeEvent" msprop:Generator_TablePropName="CatalogoVacunas" msprop:Generator_RowChangedName="CatalogoVacunasRowChanged" msprop:Generator_UserTableName="CatalogoVacunas" msprop:Generator_RowChangingName="CatalogoVacunasRowChanging" msprop:Generator_TableClassName="CatalogoVacunasDataTable" msprop:Generator_TableVarName="tableCatalogoVacunas">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="NombreVacuna" msprop:Generator_UserColumnName="NombreVacuna" msprop:Generator_ColumnPropNameInTable="NombreVacunaColumn" msprop:Generator_ColumnPropNameInRow="NombreVacuna" msprop:Generator_ColumnVarNameInTable="columnNombreVacuna" type="xs:string" minOccurs="0" />
+              <xs:element name="Descripcion" msprop:Generator_UserColumnName="Descripcion" msprop:Generator_ColumnPropNameInTable="DescripcionColumn" msprop:Generator_ColumnPropNameInRow="Descripcion" msprop:Generator_ColumnVarNameInTable="columnDescripcion" type="xs:string" minOccurs="0" />
+              <xs:element name="NombreEnfermedad" msprop:Generator_UserColumnName="NombreEnfermedad" msprop:Generator_ColumnPropNameInTable="NombreEnfermedadColumn" msprop:Generator_ColumnPropNameInRow="NombreEnfermedad" msprop:Generator_ColumnVarNameInTable="columnNombreEnfermedad" type="xs:string" minOccurs="0" />
+              <xs:element name="NombreEspecie" msprop:Generator_UserColumnName="NombreEspecie" msprop:Generator_ColumnPropNameInTable="NombreEspecieColumn" msprop:Generator_ColumnPropNameInRow="NombreEspecie" msprop:Generator_ColumnVarNameInTable="columnNombreEspecie" type="xs:string" minOccurs="0" />
+              <xs:element name="Dosis" msprop:Generator_UserColumnName="Dosis" msprop:Generator_ColumnPropNameInTable="DosisColumn" msprop:Generator_ColumnPropNameInRow="Dosis" msprop:Generator_ColumnVarNameInTable="columnDosis" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Medida" msprop:Generator_UserColumnName="Medida" msprop:Generator_ColumnPropNameInTable="MedidaColumn" msprop:Generator_ColumnPropNameInRow="Medida" msprop:Generator_ColumnVarNameInTable="columnMedida" type="xs:string" minOccurs="0" />
+              <xs:element name="FrecuenciaIntervalo" msprop:Generator_UserColumnName="FrecuenciaIntervalo" msprop:Generator_ColumnPropNameInTable="FrecuenciaIntervaloColumn" msprop:Generator_ColumnPropNameInRow="FrecuenciaIntervalo" msprop:Generator_ColumnVarNameInTable="columnFrecuenciaIntervalo" type="xs:int" minOccurs="0" />
+              <xs:element name="FrecuenciaUnidad" msprop:Generator_UserColumnName="FrecuenciaUnidad" msprop:Generator_ColumnPropNameInTable="FrecuenciaUnidadColumn" msprop:Generator_ColumnPropNameInRow="FrecuenciaUnidad" msprop:Generator_ColumnVarNameInTable="columnFrecuenciaUnidad" type="xs:string" minOccurs="0" />
+              <xs:element name="NumeroDosis" msprop:Generator_UserColumnName="NumeroDosis" msprop:Generator_ColumnPropNameInTable="NumeroDosisColumn" msprop:Generator_ColumnPropNameInRow="NumeroDosis" msprop:Generator_ColumnVarNameInTable="columnNumeroDosis" type="xs:int" minOccurs="0" />
+              <xs:element name="EdadMinimaMeses" msprop:Generator_UserColumnName="EdadMinimaMeses" msprop:Generator_ColumnPropNameInTable="EdadMinimaMesesColumn" msprop:Generator_ColumnPropNameInRow="EdadMinimaMeses" msprop:Generator_ColumnVarNameInTable="columnEdadMinimaMeses" type="xs:int" minOccurs="0" />
+              <xs:element name="EdadMaximaMeses" msprop:Generator_UserColumnName="EdadMaximaMeses" msprop:Generator_ColumnPropNameInTable="EdadMaximaMesesColumn" msprop:Generator_ColumnPropNameInRow="EdadMaximaMeses" msprop:Generator_ColumnVarNameInTable="columnEdadMaximaMeses" type="xs:int" minOccurs="0" />
+              <xs:element name="ViaAdministracion" msprop:Generator_UserColumnName="ViaAdministracion" msprop:Generator_ColumnPropNameInTable="ViaAdministracionColumn" msprop:Generator_ColumnPropNameInRow="ViaAdministracion" msprop:Generator_ColumnVarNameInTable="columnViaAdministracion" type="xs:string" minOccurs="0" />
+              <xs:element name="NombreUsuario" msprop:Generator_UserColumnName="NombreUsuario" msprop:Generator_ColumnPropNameInTable="NombreUsuarioColumn" msprop:Generator_ColumnPropNameInRow="NombreUsuario" msprop:Generator_ColumnVarNameInTable="columnNombreUsuario" type="xs:string" minOccurs="0" />
+              <xs:element name="FechaRegistro" msprop:Generator_UserColumnName="FechaRegistro" msprop:Generator_ColumnPropNameInTable="FechaRegistroColumn" msprop:Generator_ColumnPropNameInRow="FechaRegistro" msprop:Generator_ColumnVarNameInTable="columnFechaRegistro" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Vacunas" msprop:Generator_RowEvHandlerName="VacunasRowChangeEventHandler" msprop:Generator_RowDeletedName="VacunasRowDeleted" msprop:Generator_RowDeletingName="VacunasRowDeleting" msprop:Generator_RowEvArgName="VacunasRowChangeEvent" msprop:Generator_TablePropName="Vacunas" msprop:Generator_RowChangedName="VacunasRowChanged" msprop:Generator_RowChangingName="VacunasRowChanging" msprop:Generator_TableClassName="VacunasDataTable" msprop:Generator_RowClassName="VacunasRow" msprop:Generator_TableVarName="tableVacunas" msprop:Generator_UserTableName="Vacunas">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="VacunaID" msprop:Generator_ColumnPropNameInRow="VacunaID" msprop:Generator_ColumnPropNameInTable="VacunaIDColumn" msprop:Generator_ColumnVarNameInTable="columnVacunaID" msprop:Generator_UserColumnName="VacunaID" type="xs:int" minOccurs="0" />
+              <xs:element name="NombreVacuna" msprop:Generator_ColumnPropNameInRow="NombreVacuna" msprop:Generator_ColumnPropNameInTable="NombreVacunaColumn" msprop:Generator_ColumnVarNameInTable="columnNombreVacuna" msprop:Generator_UserColumnName="NombreVacuna" type="xs:string" minOccurs="0" />
+              <xs:element name="Descripcion" msprop:Generator_ColumnPropNameInRow="Descripcion" msprop:Generator_ColumnPropNameInTable="DescripcionColumn" msprop:Generator_ColumnVarNameInTable="columnDescripcion" msprop:Generator_UserColumnName="Descripcion" type="xs:string" minOccurs="0" />
+              <xs:element name="NombreEnfermedad" msprop:Generator_ColumnPropNameInRow="NombreEnfermedad" msprop:Generator_ColumnPropNameInTable="NombreEnfermedadColumn" msprop:Generator_ColumnVarNameInTable="columnNombreEnfermedad" msprop:Generator_UserColumnName="NombreEnfermedad" type="xs:string" minOccurs="0" />
+              <xs:element name="NombreEspecie" msprop:Generator_ColumnPropNameInRow="NombreEspecie" msprop:Generator_ColumnPropNameInTable="NombreEspecieColumn" msprop:Generator_ColumnVarNameInTable="columnNombreEspecie" msprop:Generator_UserColumnName="NombreEspecie" type="xs:string" minOccurs="0" />
+              <xs:element name="NombreUsuario" msprop:Generator_ColumnPropNameInRow="NombreUsuario" msprop:Generator_ColumnPropNameInTable="NombreUsuarioColumn" msprop:Generator_ColumnVarNameInTable="columnNombreUsuario" msprop:Generator_UserColumnName="NombreUsuario" type="xs:string" minOccurs="0" />
+              <xs:element name="FechaRegistro" msprop:Generator_ColumnPropNameInRow="FechaRegistro" msprop:Generator_ColumnPropNameInTable="FechaRegistroColumn" msprop:Generator_ColumnVarNameInTable="columnFechaRegistro" msprop:Generator_UserColumnName="FechaRegistro" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DetallesVacuna" msprop:Generator_RowEvHandlerName="DetallesVacunaRowChangeEventHandler" msprop:Generator_RowDeletedName="DetallesVacunaRowDeleted" msprop:Generator_RowDeletingName="DetallesVacunaRowDeleting" msprop:Generator_RowEvArgName="DetallesVacunaRowChangeEvent" msprop:Generator_TablePropName="DetallesVacuna" msprop:Generator_RowChangedName="DetallesVacunaRowChanged" msprop:Generator_RowChangingName="DetallesVacunaRowChanging" msprop:Generator_TableClassName="DetallesVacunaDataTable" msprop:Generator_RowClassName="DetallesVacunaRow" msprop:Generator_TableVarName="tableDetallesVacuna" msprop:Generator_UserTableName="DetallesVacuna">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="NombreVacuna" msprop:Generator_ColumnPropNameInRow="NombreVacuna" msprop:Generator_ColumnPropNameInTable="NombreVacunaColumn" msprop:Generator_ColumnVarNameInTable="columnNombreVacuna" msprop:Generator_UserColumnName="NombreVacuna" type="xs:string" minOccurs="0" />
+              <xs:element name="Dosis" msprop:Generator_ColumnPropNameInRow="Dosis" msprop:Generator_ColumnPropNameInTable="DosisColumn" msprop:Generator_ColumnVarNameInTable="columnDosis" msprop:Generator_UserColumnName="Dosis" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Medida" msprop:Generator_ColumnPropNameInRow="Medida" msprop:Generator_ColumnPropNameInTable="MedidaColumn" msprop:Generator_ColumnVarNameInTable="columnMedida" msprop:Generator_UserColumnName="Medida" type="xs:string" minOccurs="0" />
+              <xs:element name="FrecuenciaIntervalo" msprop:Generator_ColumnPropNameInRow="FrecuenciaIntervalo" msprop:Generator_ColumnPropNameInTable="FrecuenciaIntervaloColumn" msprop:Generator_ColumnVarNameInTable="columnFrecuenciaIntervalo" msprop:Generator_UserColumnName="FrecuenciaIntervalo" type="xs:int" minOccurs="0" />
+              <xs:element name="FrecuenciaUnidad" msprop:Generator_ColumnPropNameInRow="FrecuenciaUnidad" msprop:Generator_ColumnPropNameInTable="FrecuenciaUnidadColumn" msprop:Generator_ColumnVarNameInTable="columnFrecuenciaUnidad" msprop:Generator_UserColumnName="FrecuenciaUnidad" type="xs:string" minOccurs="0" />
+              <xs:element name="NumeroDosis" msprop:Generator_ColumnPropNameInRow="NumeroDosis" msprop:Generator_ColumnPropNameInTable="NumeroDosisColumn" msprop:Generator_ColumnVarNameInTable="columnNumeroDosis" msprop:Generator_UserColumnName="NumeroDosis" type="xs:int" minOccurs="0" />
+              <xs:element name="EdadMinimaMeses" msprop:Generator_ColumnPropNameInRow="EdadMinimaMeses" msprop:Generator_ColumnPropNameInTable="EdadMinimaMesesColumn" msprop:Generator_ColumnVarNameInTable="columnEdadMinimaMeses" msprop:Generator_UserColumnName="EdadMinimaMeses" type="xs:int" minOccurs="0" />
+              <xs:element name="EdadMaximaMeses" msprop:Generator_ColumnPropNameInRow="EdadMaximaMeses" msprop:Generator_ColumnPropNameInTable="EdadMaximaMesesColumn" msprop:Generator_ColumnVarNameInTable="columnEdadMaximaMeses" msprop:Generator_UserColumnName="EdadMaximaMeses" type="xs:int" minOccurs="0" />
+              <xs:element name="ViaAdministracion" msprop:Generator_ColumnPropNameInRow="ViaAdministracion" msprop:Generator_ColumnPropNameInTable="ViaAdministracionColumn" msprop:Generator_ColumnVarNameInTable="columnViaAdministracion" msprop:Generator_UserColumnName="ViaAdministracion" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ConfiguracionEmpresa" msprop:Generator_RowEvHandlerName="ConfiguracionEmpresaRowChangeEventHandler" msprop:Generator_RowDeletedName="ConfiguracionEmpresaRowDeleted" msprop:Generator_RowDeletingName="ConfiguracionEmpresaRowDeleting" msprop:Generator_RowEvArgName="ConfiguracionEmpresaRowChangeEvent" msprop:Generator_TablePropName="ConfiguracionEmpresa" msprop:Generator_RowChangedName="ConfiguracionEmpresaRowChanged" msprop:Generator_RowChangingName="ConfiguracionEmpresaRowChanging" msprop:Generator_TableClassName="ConfiguracionEmpresaDataTable" msprop:Generator_RowClassName="ConfiguracionEmpresaRow" msprop:Generator_TableVarName="tableConfiguracionEmpresa" msprop:Generator_UserTableName="ConfiguracionEmpresa">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Logo" msprop:Generator_ColumnPropNameInRow="Logo" msprop:Generator_ColumnPropNameInTable="LogoColumn" msprop:Generator_ColumnVarNameInTable="columnLogo" msprop:Generator_UserColumnName="Logo" type="xs:base64Binary" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

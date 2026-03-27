@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetDetalleCompras" targetNamespace="http://tempuri.org/DataSetDetalleCompras.xsd" xmlns:mstns="http://tempuri.org/DataSetDetalleCompras.xsd" xmlns="http://tempuri.org/DataSetDetalleCompras.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetDetalleCompras" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="DataSetDetalleCompras" msprop:Generator_DataSetName="DataSetDetalleCompras">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DetalleComprasArticulo" msprop:Generator_RowEvHandlerName="DetalleComprasArticuloRowChangeEventHandler" msprop:Generator_RowDeletedName="DetalleComprasArticuloRowDeleted" msprop:Generator_RowDeletingName="DetalleComprasArticuloRowDeleting" msprop:Generator_RowEvArgName="DetalleComprasArticuloRowChangeEvent" msprop:Generator_TablePropName="DetalleComprasArticulo" msprop:Generator_RowChangedName="DetalleComprasArticuloRowChanged" msprop:Generator_RowChangingName="DetalleComprasArticuloRowChanging" msprop:Generator_TableClassName="DetalleComprasArticuloDataTable" msprop:Generator_RowClassName="DetalleComprasArticuloRow" msprop:Generator_TableVarName="tableDetalleComprasArticulo" msprop:Generator_UserTableName="DetalleComprasArticulo">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Articulo" msprop:Generator_ColumnPropNameInRow="Articulo" msprop:Generator_ColumnPropNameInTable="ArticuloColumn" msprop:Generator_ColumnVarNameInTable="columnArticulo" msprop:Generator_UserColumnName="Articulo" type="xs:string" minOccurs="0" />
+              <xs:element name="FechaCompra" msprop:Generator_ColumnPropNameInRow="FechaCompra" msprop:Generator_ColumnPropNameInTable="FechaCompraColumn" msprop:Generator_ColumnVarNameInTable="columnFechaCompra" msprop:Generator_UserColumnName="FechaCompra" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Cantidad" msprop:Generator_ColumnPropNameInRow="Cantidad" msprop:Generator_ColumnPropNameInTable="CantidadColumn" msprop:Generator_ColumnVarNameInTable="columnCantidad" msprop:Generator_UserColumnName="Cantidad" type="xs:int" minOccurs="0" />
+              <xs:element name="PrecioUnitario" msprop:Generator_ColumnPropNameInRow="PrecioUnitario" msprop:Generator_ColumnPropNameInTable="PrecioUnitarioColumn" msprop:Generator_ColumnVarNameInTable="columnPrecioUnitario" msprop:Generator_UserColumnName="PrecioUnitario" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

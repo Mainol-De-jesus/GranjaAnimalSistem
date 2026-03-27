@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="5e4f064a8e7848a5ac8679485463b1f0" Name="Diagram1" ZoomLevel="17">
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.Almacen" Width="1.5" PointX="5.25" PointY="74.125" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.Animal" Width="1.5" PointX="9.75" PointY="46.25" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.AnimalesEnfermos" Width="1.5" PointX="12" PointY="46.375" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.AplicacionTratamiento" Width="1.5" PointX="27" PointY="40.25" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.AplicarVacuna" Width="1.5" PointX="12" PointY="38.25" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.Articulo" Width="1.5" PointX="5.25" PointY="26.125" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.AsignacionEstabloAnimal" Width="1.5" PointX="15" PointY="50.375" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.AsignacionEstabloEmpleados" Width="1.5" PointX="10.5" PointY="52.625" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.CompraArticulos" Width="1.5" PointX="5.25" PointY="31.125" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.CondicionAnimal" Width="1.5" PointX="18" PointY="47.25" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.ConfiguracionSistema" Width="1.5" PointX="0.75" PointY="0.75" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.DesasignacionEstabloAnimal" Width="1.5" PointX="20.25" PointY="43.125" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.DesasignacionEstabloEmpleados" Width="1.5" PointX="14.75" PointY="44" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.DetalleComprasArticulos" Width="1.5" PointX="7.5" PointY="31.625" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.DetalleDiagnosticoAnimal" Width="1.5" PointX="22.5" PointY="54" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.DetalleEntrada" Width="1.5" PointX="7.5" PointY="42.5" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.DetalleSalida" Width="1.5" PointX="7.5" PointY="51" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.DetallesProduccionAnimal" Width="1.5" PointX="12" PointY="42.75" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.DetalleTratamiento" Width="1.5" PointX="24.75" PointY="45.5" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.DetalleVacuna" Width="1.5" PointX="18" PointY="50.625" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.DiagnosticoAnimal" Width="1.5" PointX="20.25" PointY="46.25" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.Empleados" Width="1.5" PointX="5.25" PointY="36.25" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.Enfermedades" Width="1.5" PointX="7.5" PointY="61.625" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.EntradaAlmacen" Width="1.5" PointX="5.25" PointY="42.875" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.Especie" Width="1.5" PointX="5.25" PointY="60" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.Establo" Width="1.5" PointX="5.25" PointY="65.125" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.EstadoSaludAnimal" Width="1.5" PointX="22.5" PointY="42.5" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.InventarioActual" Width="1.5" PointX="5.25" PointY="71" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.LogoEmpresa" Width="1.5" PointX="2.75" PointY="0.75" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.Procedencia" Width="1.5" PointX="7.5" PointY="55.875" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.ProduccionAnimal" Width="1.5" PointX="8.25" PointY="36.75" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.Proveedor" Width="1.5" PointX="3" PointY="31" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.Puestos" Width="1.5" PointX="3" PointY="43.375" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.Raza" Width="1.5" PointX="7.5" PointY="58.625" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.Rol" Width="1.5" PointX="0.75" PointY="37.375" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.SalidaAlmacen" Width="1.5" PointX="5.25" PointY="51.625" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.SalidaAnimal" Width="1.5" PointX="17.25" PointY="42.75" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.sysdiagrams" Width="1.5" PointX="0.75" PointY="3.75" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.TipoArticulo" Width="1.5" PointX="3" PointY="27.25" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.TipoDiagnostico" Width="1.5" PointX="20.25" PointY="54.5" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.TipoProduccion" Width="1.5" PointX="6" PointY="46.375" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.TipoTratamiento" Width="1.5" PointX="20.25" PointY="38.5" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.Tratamiento" Width="1.5" PointX="22.5" PointY="37.625" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.UbicacionFisica" Width="1.5" PointX="5.25" PointY="55" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.Usuarios" Width="1.5" PointX="3" PointY="34.625" />
+        <EntityTypeShape EntityType="GestionAnimalesDBModel.Vacuna" Width="1.5" PointX="12.75" PointY="50.875" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Almacen__TipoArt__0FEC5ADD" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__DetalleSa__Almac__63D8CE75" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Ubicacion__Almac__14B10FFA" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Animal__EspecieI__44FF419A" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Animal__Proceden__46E78A0C" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Animal__RazaID__45F365D3" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Animal__UsuarioI__49C3F6B7" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__AnimalesE__Anima__27F8EE98" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__AplicarVa__Anima__73501C2F" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Asignacio__Anima__4CA06362" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__DetallesP__Anima__17C286CF" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__SalidaAni__Anima__03F0984C" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_Diagnostico_Animal" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_EstadoSalud_Animal" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__AnimalesE__Diagn__28ED12D1" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Aplicacio__Detal__14E61A24" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Aplicacio__Usuar__16CE6296" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__AplicarVa__Artic__753864A1" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__AplicarVa__Detal__74444068" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__AplicarVa__Usuar__762C88DA" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__DetalleCo__Artic__0E391C95" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__DetalleEn__Artic__6991A7CB" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__DetalleSa__Artic__62E4AA3C" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Ubicacion__Artic__15A53433" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_Articulo_TipoArticulo" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_DetalleTratamiento_Articulo" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_DetalleVacuna_Articulo" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Asignacio__Estab__4D94879B" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Asignacio__Usuar__4E88ABD4" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Desasigna__Asign__062DE679" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_Diagnostico_Asignacion" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_SalidaAnimal_Asignacion" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Asignacio__Emple__37A5467C" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Asignacio__Estab__38996AB5" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Asignacio__Usuar__398D8EEE" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Desasigna__Asign__0169315C" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__CompraArt__Prove__6FE99F9F" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__CompraArt__Usuar__70DDC3D8" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__DetalleCo__Compr__0D44F85C" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_Diagnostico_Condicion" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_EstadoSalud_Condicion" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Desasigna__Usuar__07220AB2" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Desasigna__Usuar__025D5595" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__DetalleDi__Diagn__73DA2C14" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__DetalleDi__Enfer__74CE504D" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__DetalleDi__TipoD__75C27486" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_DetalleTratamiento_DetalleDiagnosticoAnimal" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__DetalleEn__Entra__689D8392" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__DetalleSa__Inven__61F08603" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__DetalleSa__Salid__60FC61CA" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__DetalleSa__Ubica__64CCF2AE" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__DetallesP__Produ__756D6ECB" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__DetalleTr__Trata__628FA481" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__DetalleVa__Vacun__6F7F8B4B" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_Diagnostico_Usuario" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_EstadoSalud_Diagnostico" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_Tratamiento_DiagnosticoAnimal" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Empleados__Puest__2F10007B" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Empleados__Usuar__300424B4" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Vacuna__Enfermed__6BAEFA67" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_Enfermedades_Especies" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__EntradaAl__Usuar__351DDF8C" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Especie__Usuario__3D5E1FD2" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Raza__EspecieID__403A8C7D" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Vacuna__EspecieI__6CA31EA0" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Establo__Usuario__33D4B598" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_EstadoSalud_Tratamiento" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_EstadoSalud_Usuario" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_EstadoSalud_Vacuna" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Produccio__Usuar__70A8B9AE" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_ProduccionAnimal_TipoProduccion" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Usuarios__RolID__2B3F6F97" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__SalidaAlm__Usuar__4830B400" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__SalidaAni__Usuar__04E4BC85" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK_Tratamiento_TipoTratamientoID" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Tratamien__Usuar__5FB337D6" />
+        <AssociationConnector Association="GestionAnimalesDBModel.FK__Vacuna__UsuarioI__6ABAD62E" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

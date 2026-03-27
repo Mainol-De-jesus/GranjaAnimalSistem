@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetStockCritico" targetNamespace="http://tempuri.org/DataSetStockCritico.xsd" xmlns:mstns="http://tempuri.org/DataSetStockCritico.xsd" xmlns="http://tempuri.org/DataSetStockCritico.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetStockCritico" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="DataSetStockCritico" msprop:Generator_DataSetName="DataSetStockCritico">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="StockCritico" msprop:Generator_RowEvHandlerName="StockCriticoRowChangeEventHandler" msprop:Generator_RowDeletedName="StockCriticoRowDeleted" msprop:Generator_RowDeletingName="StockCriticoRowDeleting" msprop:Generator_RowEvArgName="StockCriticoRowChangeEvent" msprop:Generator_TablePropName="StockCritico" msprop:Generator_RowChangedName="StockCriticoRowChanged" msprop:Generator_RowChangingName="StockCriticoRowChanging" msprop:Generator_TableClassName="StockCriticoDataTable" msprop:Generator_RowClassName="StockCriticoRow" msprop:Generator_TableVarName="tableStockCritico" msprop:Generator_UserTableName="StockCritico">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Articulo" msprop:Generator_ColumnPropNameInRow="Articulo" msprop:Generator_ColumnPropNameInTable="ArticuloColumn" msprop:Generator_ColumnVarNameInTable="columnArticulo" msprop:Generator_UserColumnName="Articulo" type="xs:string" minOccurs="0" />
+              <xs:element name="CantidadDisponible" msprop:Generator_ColumnPropNameInRow="CantidadDisponible" msprop:Generator_ColumnPropNameInTable="CantidadDisponibleColumn" msprop:Generator_ColumnVarNameInTable="columnCantidadDisponible" msprop:Generator_UserColumnName="CantidadDisponible" type="xs:int" minOccurs="0" />
+              <xs:element name="SockMinimo" msprop:Generator_ColumnPropNameInRow="SockMinimo" msprop:Generator_ColumnPropNameInTable="SockMinimoColumn" msprop:Generator_ColumnVarNameInTable="columnSockMinimo" msprop:Generator_UserColumnName="SockMinimo" type="xs:int" minOccurs="0" />
+              <xs:element name="FechaVencimiento" msprop:Generator_ColumnPropNameInRow="FechaVencimiento" msprop:Generator_ColumnPropNameInTable="FechaVencimientoColumn" msprop:Generator_ColumnVarNameInTable="columnFechaVencimiento" msprop:Generator_UserColumnName="FechaVencimiento" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Lote" msprop:Generator_ColumnPropNameInRow="Lote" msprop:Generator_ColumnPropNameInTable="LoteColumn" msprop:Generator_ColumnVarNameInTable="columnLote" msprop:Generator_UserColumnName="Lote" type="xs:string" minOccurs="0" />
+              <xs:element name="FechaActualizacion" msprop:Generator_ColumnPropNameInRow="FechaActualizacion" msprop:Generator_ColumnPropNameInTable="FechaActualizacionColumn" msprop:Generator_ColumnVarNameInTable="columnFechaActualizacion" msprop:Generator_UserColumnName="FechaActualizacion" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,731 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.SqlServer.Types.160.1000.6\build\net462\Microsoft.SqlServer.Types.props" Condition="Exists('..\packages\Microsoft.SqlServer.Types.160.1000.6\build\net462\Microsoft.SqlServer.Types.props')" />
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{45DEF15E-FF2C-43CC-AA97-7597C149F152}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ReportesApp</RootNamespace>
+    <AssemblyName>ReportesApp</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.7\lib\net48\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=16.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Types.160.1000.6\lib\net462\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DataSetActividades.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetActividades.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetCompras.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetCompras.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetComprasPorPeriodo.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetComprasPorPeriodo.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetDetalleCompras.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetDetalleCompras.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetEntradasAlmacen.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetEntradasAlmacen.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetHistorialClinico.cs">
+      <DependentUpon>DataSetHistorialClinico.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetHistorialClinico.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetHistorialClinico.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetInventarioActual.cs">
+      <DependentUpon>DataSetInventarioActual.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetInventarioActual.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetInventarioActual.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetMovimiento.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetMovimiento.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetSalidasAlmacen.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetSalidasAlmacen.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetStockCritico.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetStockCritico.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetUbicacion.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetUbicacion.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetVariacionesStock.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetVariacionesStock.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSetVencimiento.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetVencimiento.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DsAnimalesTratados.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DsAnimalesTratados.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DsArticulosUsados.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DsArticulosUsados.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DsCatalogoVacunas.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DsCatalogoVacunas.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DsDiagnosticosPorFechas.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DsDiagnosticosPorFechas.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DsDiagnosticosPorPeriodo.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DsDiagnosticosPorPeriodo.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DsHistorialClinico.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DsHistorialClinico.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DsHistorialVacunacion.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DsHistorialVacunacion.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DsProximasVacunas.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DsProximasVacunas.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DsResumenEspecie.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DsResumenEspecie.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DsVacunasUsuario.cs">
+      <DependentUpon>DsVacunasUsuario.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DsVacunasUsuario.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DsVacunasUsuario.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="FormCatalogoVacunas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCatalogoVacunas.Designer.cs">
+      <DependentUpon>FormCatalogoVacunas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDiagnosticosPorPeriodo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDiagnosticosPorPeriodo.Designer.cs">
+      <DependentUpon>FormDiagnosticosPorPeriodo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormEntradasAlmacen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormEntradasAlmacen.Designer.cs">
+      <DependentUpon>FormEntradasAlmacen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProximasVacunas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProximasVacunas.Designer.cs">
+      <DependentUpon>FormProximasVacunas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReporteAnimalesTratados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReporteAnimalesTratados.Designer.cs">
+      <DependentUpon>FormReporteAnimalesTratados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReporteCompras.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReporteCompras.Designer.cs">
+      <DependentUpon>FormReporteCompras.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReporteDetalleCompras.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReporteDetalleCompras.Designer.cs">
+      <DependentUpon>FormReporteDetalleCompras.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReporteHistorialClinicoAnimal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReporteHistorialClinicoAnimal.Designer.cs">
+      <DependentUpon>FormReporteHistorialClinicoAnimal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReporteHistorialVacunacion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReporteHistorialVacunacion.Designer.cs">
+      <DependentUpon>FormReporteHistorialVacunacion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReporteInventario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReporteInventario.Designer.cs">
+      <DependentUpon>FormReporteInventario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReporteResumenVacunaEspecie.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReporteResumenVacunaEspecie.Designer.cs">
+      <DependentUpon>FormReporteResumenVacunaEspecie.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReportesSalidasAlmacen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReportesSalidasAlmacen.Designer.cs">
+      <DependentUpon>FormReportesSalidasAlmacen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormUsoArticulos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormUsoArticulos.Designer.cs">
+      <DependentUpon>FormUsoArticulos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ReporteActividadesUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReporteActividadesUsuario.Designer.cs">
+      <DependentUpon>ReporteActividadesUsuario.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReporteArticulosVencimiento.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReporteArticulosVencimiento.Designer.cs">
+      <DependentUpon>ReporteArticulosVencimiento.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReporteComprasPeriodo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReporteComprasPeriodo.Designer.cs">
+      <DependentUpon>ReporteComprasPeriodo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReporteHistorialClinicoAnimal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReporteHistorialClinicoAnimal.Designer.cs">
+      <DependentUpon>ReporteHistorialClinicoAnimal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReporteMovimientoArticulo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReporteMovimientoArticulo.Designer.cs">
+      <DependentUpon>ReporteMovimientoArticulo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReporteStockCritico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReporteStockCritico.Designer.cs">
+      <DependentUpon>ReporteStockCritico.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReporteUbicacionFisica.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReporteUbicacionFisica.Designer.cs">
+      <DependentUpon>ReporteUbicacionFisica.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReporteVariacionesStock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReporteVariacionesStock.Designer.cs">
+      <DependentUpon>ReporteVariacionesStock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VacunasPorUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VacunasPorUsuario.Designer.cs">
+      <DependentUpon>VacunasPorUsuario.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="FormCatalogoVacunas.resx">
+      <DependentUpon>FormCatalogoVacunas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDiagnosticosPorPeriodo.resx">
+      <DependentUpon>FormDiagnosticosPorPeriodo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormEntradasAlmacen.resx">
+      <DependentUpon>FormEntradasAlmacen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProximasVacunas.resx">
+      <DependentUpon>FormProximasVacunas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReporteAnimalesTratados.resx">
+      <DependentUpon>FormReporteAnimalesTratados.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReporteCompras.resx">
+      <DependentUpon>FormReporteCompras.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReporteDetalleCompras.resx">
+      <DependentUpon>FormReporteDetalleCompras.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReporteHistorialClinicoAnimal.resx">
+      <DependentUpon>FormReporteHistorialClinicoAnimal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReporteHistorialVacunacion.resx">
+      <DependentUpon>FormReporteHistorialVacunacion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReporteInventario.resx">
+      <DependentUpon>FormReporteInventario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReporteResumenVacunaEspecie.resx">
+      <DependentUpon>FormReporteResumenVacunaEspecie.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReportesSalidasAlmacen.resx">
+      <DependentUpon>FormReportesSalidasAlmacen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormUsoArticulos.resx">
+      <DependentUpon>FormUsoArticulos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="ReporteActividadesUsuario.resx">
+      <DependentUpon>ReporteActividadesUsuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReporteArticulosVencimiento.resx">
+      <DependentUpon>ReporteArticulosVencimiento.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReporteComprasPeriodo.resx">
+      <DependentUpon>ReporteComprasPeriodo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReporteHistorialClinicoAnimal.resx">
+      <DependentUpon>ReporteHistorialClinicoAnimal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReporteMovimientoArticulo.resx">
+      <DependentUpon>ReporteMovimientoArticulo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReporteStockCritico.resx">
+      <DependentUpon>ReporteStockCritico.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\ReporteActividadesUsuario.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteAnimalesTratados.rdlc">
+      <CustomToolNamespace>ReportesApp.Reportes</CustomToolNamespace>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\ReporteCatalogoVacunas.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteComprasMensuales.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteComprasProveedor.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteDetalleComprasArticulo.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteDiagnosticosPorFechas.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteEntradasAlmacen.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteHistorialClinicoAnimal.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteHistorialClinicoAnimalCompleto.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteHistorialVacunacion.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteInventarioActual.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteMovimientoArticulo.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteProximasVacunas.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteResumenVacunacionEspecie.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteSalidasAlmacen.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteStockCritico.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteUbicacionFisica.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteUsoArticulos.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteVacunasPorUsuario.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteVariacionesStock.rdlc" />
+    <EmbeddedResource Include="Reportes\ReporteVencimiento.rdlc" />
+    <EmbeddedResource Include="ReporteUbicacionFisica.resx">
+      <DependentUpon>ReporteUbicacionFisica.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReporteVariacionesStock.resx">
+      <DependentUpon>ReporteVariacionesStock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VacunasPorUsuario.resx">
+      <DependentUpon>VacunasPorUsuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="DataSetActividades.xsc">
+      <DependentUpon>DataSetActividades.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetActividades.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetActividades.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetActividades.xss">
+      <DependentUpon>DataSetActividades.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCompras.xsc">
+      <DependentUpon>DataSetCompras.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetCompras.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetCompras.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetCompras.xss">
+      <DependentUpon>DataSetCompras.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetComprasPorPeriodo.xsc">
+      <DependentUpon>DataSetComprasPorPeriodo.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetComprasPorPeriodo.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetComprasPorPeriodo.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetComprasPorPeriodo.xss">
+      <DependentUpon>DataSetComprasPorPeriodo.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetDetalleCompras.xsc">
+      <DependentUpon>DataSetDetalleCompras.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetDetalleCompras.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetDetalleCompras.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetDetalleCompras.xss">
+      <DependentUpon>DataSetDetalleCompras.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetEntradasAlmacen.xsc">
+      <DependentUpon>DataSetEntradasAlmacen.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetEntradasAlmacen.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetEntradasAlmacen.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetEntradasAlmacen.xss">
+      <DependentUpon>DataSetEntradasAlmacen.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetHistorialClinico.xsc">
+      <DependentUpon>DataSetHistorialClinico.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetHistorialClinico.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetHistorialClinico.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetHistorialClinico.xss">
+      <DependentUpon>DataSetHistorialClinico.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetInventarioActual.xsc">
+      <DependentUpon>DataSetInventarioActual.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetInventarioActual.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetInventarioActual.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetInventarioActual.xss">
+      <DependentUpon>DataSetInventarioActual.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetMovimiento.xsc">
+      <DependentUpon>DataSetMovimiento.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetMovimiento.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetMovimiento.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetMovimiento.xss">
+      <DependentUpon>DataSetMovimiento.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetSalidasAlmacen.xsc">
+      <DependentUpon>DataSetSalidasAlmacen.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetSalidasAlmacen.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetSalidasAlmacen.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetSalidasAlmacen.xss">
+      <DependentUpon>DataSetSalidasAlmacen.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetStockCritico.xsc">
+      <DependentUpon>DataSetStockCritico.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetStockCritico.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetStockCritico.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetStockCritico.xss">
+      <DependentUpon>DataSetStockCritico.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetUbicacion.xsc">
+      <DependentUpon>DataSetUbicacion.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetUbicacion.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetUbicacion.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetUbicacion.xss">
+      <DependentUpon>DataSetUbicacion.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetVariacionesStock.xsc">
+      <DependentUpon>DataSetVariacionesStock.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetVariacionesStock.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetVariacionesStock.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetVariacionesStock.xss">
+      <DependentUpon>DataSetVariacionesStock.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetVencimiento.xsc">
+      <DependentUpon>DataSetVencimiento.xsd</DependentUpon>
+    </None>
+    <None Include="DataSetVencimiento.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetVencimiento.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSetVencimiento.xss">
+      <DependentUpon>DataSetVencimiento.xsd</DependentUpon>
+    </None>
+    <None Include="DsAnimalesTratados.xsc">
+      <DependentUpon>DsAnimalesTratados.xsd</DependentUpon>
+    </None>
+    <None Include="DsAnimalesTratados.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DsAnimalesTratados.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DsAnimalesTratados.xss">
+      <DependentUpon>DsAnimalesTratados.xsd</DependentUpon>
+    </None>
+    <None Include="DsArticulosUsados.xsc">
+      <DependentUpon>DsArticulosUsados.xsd</DependentUpon>
+    </None>
+    <None Include="DsArticulosUsados.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DsArticulosUsados.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DsArticulosUsados.xss">
+      <DependentUpon>DsArticulosUsados.xsd</DependentUpon>
+    </None>
+    <None Include="DsCatalogoVacunas.xsc">
+      <DependentUpon>DsCatalogoVacunas.xsd</DependentUpon>
+    </None>
+    <None Include="DsCatalogoVacunas.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DsCatalogoVacunas.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DsCatalogoVacunas.xss">
+      <DependentUpon>DsCatalogoVacunas.xsd</DependentUpon>
+    </None>
+    <None Include="DsDiagnosticosPorFechas.xsc">
+      <DependentUpon>DsDiagnosticosPorFechas.xsd</DependentUpon>
+    </None>
+    <None Include="DsDiagnosticosPorFechas.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DsDiagnosticosPorFechas.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DsDiagnosticosPorFechas.xss">
+      <DependentUpon>DsDiagnosticosPorFechas.xsd</DependentUpon>
+    </None>
+    <None Include="DsDiagnosticosPorPeriodo.xsc">
+      <DependentUpon>DsDiagnosticosPorPeriodo.xsd</DependentUpon>
+    </None>
+    <None Include="DsDiagnosticosPorPeriodo.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DsDiagnosticosPorPeriodo.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DsDiagnosticosPorPeriodo.xss">
+      <DependentUpon>DsDiagnosticosPorPeriodo.xsd</DependentUpon>
+    </None>
+    <None Include="DsHistorialClinico.xsc">
+      <DependentUpon>DsHistorialClinico.xsd</DependentUpon>
+    </None>
+    <None Include="DsHistorialClinico.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DsHistorialClinico.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DsHistorialClinico.xss">
+      <DependentUpon>DsHistorialClinico.xsd</DependentUpon>
+    </None>
+    <None Include="DsHistorialVacunacion.xsc">
+      <DependentUpon>DsHistorialVacunacion.xsd</DependentUpon>
+    </None>
+    <None Include="DsHistorialVacunacion.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DsHistorialVacunacion.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DsHistorialVacunacion.xss">
+      <DependentUpon>DsHistorialVacunacion.xsd</DependentUpon>
+    </None>
+    <None Include="DsProximasVacunas.xsc">
+      <DependentUpon>DsProximasVacunas.xsd</DependentUpon>
+    </None>
+    <None Include="DsProximasVacunas.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DsProximasVacunas.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DsProximasVacunas.xss">
+      <DependentUpon>DsProximasVacunas.xsd</DependentUpon>
+    </None>
+    <None Include="DsResumenEspecie.xsc">
+      <DependentUpon>DsResumenEspecie.xsd</DependentUpon>
+    </None>
+    <None Include="DsResumenEspecie.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DsResumenEspecie.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DsResumenEspecie.xss">
+      <DependentUpon>DsResumenEspecie.xsd</DependentUpon>
+    </None>
+    <None Include="DsVacunasUsuario.xsc">
+      <DependentUpon>DsVacunasUsuario.xsd</DependentUpon>
+    </None>
+    <None Include="DsVacunasUsuario.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DsVacunasUsuario.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DsVacunasUsuario.xss">
+      <DependentUpon>DsVacunasUsuario.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\DataSources\DsAnimalesTratados.AnimalesTratadosDTDataTable.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DALL\DALL.csproj">
+      <Project>{aed06652-06ae-4528-9563-424f25ee5732}</Project>
+      <Name>DALL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GranjaAnimalSistem\BLL\BLL.csproj">
+      <Project>{a7c89178-f130-4296-a581-fb3dd431e6f2}</Project>
+      <Name>BLL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.targets'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.SqlServer.Types.160.1000.6\build\net462\Microsoft.SqlServer.Types.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.SqlServer.Types.160.1000.6\build\net462\Microsoft.SqlServer.Types.props'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" />
+</Project>

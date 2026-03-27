@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetUbicacion" targetNamespace="http://tempuri.org/DataSetUbicacion.xsd" xmlns:mstns="http://tempuri.org/DataSetUbicacion.xsd" xmlns="http://tempuri.org/DataSetUbicacion.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetUbicacion" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="DataSetUbicacion" msprop:Generator_DataSetName="DataSetUbicacion">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="UbicacionFisica" msprop:Generator_RowEvHandlerName="UbicacionFisicaRowChangeEventHandler" msprop:Generator_RowDeletedName="UbicacionFisicaRowDeleted" msprop:Generator_RowDeletingName="UbicacionFisicaRowDeleting" msprop:Generator_RowEvArgName="UbicacionFisicaRowChangeEvent" msprop:Generator_TablePropName="UbicacionFisica" msprop:Generator_RowChangedName="UbicacionFisicaRowChanged" msprop:Generator_RowChangingName="UbicacionFisicaRowChanging" msprop:Generator_TableClassName="UbicacionFisicaDataTable" msprop:Generator_RowClassName="UbicacionFisicaRow" msprop:Generator_TableVarName="tableUbicacionFisica" msprop:Generator_UserTableName="UbicacionFisica">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Articulo" msprop:Generator_ColumnPropNameInRow="Articulo" msprop:Generator_ColumnPropNameInTable="ArticuloColumn" msprop:Generator_ColumnVarNameInTable="columnArticulo" msprop:Generator_UserColumnName="Articulo" type="xs:string" minOccurs="0" />
+              <xs:element name="Almacen" msprop:Generator_ColumnPropNameInRow="Almacen" msprop:Generator_ColumnPropNameInTable="AlmacenColumn" msprop:Generator_ColumnVarNameInTable="columnAlmacen" msprop:Generator_UserColumnName="Almacen" type="xs:string" minOccurs="0" />
+              <xs:element name="Zona" msprop:Generator_ColumnPropNameInRow="Zona" msprop:Generator_ColumnPropNameInTable="ZonaColumn" msprop:Generator_ColumnVarNameInTable="columnZona" msprop:Generator_UserColumnName="Zona" type="xs:string" minOccurs="0" />
+              <xs:element name="Pasillo" msprop:Generator_ColumnPropNameInRow="Pasillo" msprop:Generator_ColumnPropNameInTable="PasilloColumn" msprop:Generator_ColumnVarNameInTable="columnPasillo" msprop:Generator_UserColumnName="Pasillo" type="xs:string" minOccurs="0" />
+              <xs:element name="Estanteria" msprop:Generator_ColumnPropNameInRow="Estanteria" msprop:Generator_ColumnPropNameInTable="EstanteriaColumn" msprop:Generator_ColumnVarNameInTable="columnEstanteria" msprop:Generator_UserColumnName="Estanteria" type="xs:string" minOccurs="0" />
+              <xs:element name="Nivel" msprop:Generator_ColumnPropNameInRow="Nivel" msprop:Generator_ColumnPropNameInTable="NivelColumn" msprop:Generator_ColumnVarNameInTable="columnNivel" msprop:Generator_UserColumnName="Nivel" type="xs:string" minOccurs="0" />
+              <xs:element name="Celda" msprop:Generator_ColumnPropNameInRow="Celda" msprop:Generator_ColumnPropNameInTable="CeldaColumn" msprop:Generator_ColumnVarNameInTable="columnCelda" msprop:Generator_UserColumnName="Celda" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

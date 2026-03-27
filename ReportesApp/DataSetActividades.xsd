@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetActividades" targetNamespace="http://tempuri.org/DataSetActividades.xsd" xmlns:mstns="http://tempuri.org/DataSetActividades.xsd" xmlns="http://tempuri.org/DataSetActividades.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetActividades" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DataSetActividades" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetActividades">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="ActividadesUsuario" msprop:Generator_RowClassName="ActividadesUsuarioRow" msprop:Generator_RowEvHandlerName="ActividadesUsuarioRowChangeEventHandler" msprop:Generator_RowDeletedName="ActividadesUsuarioRowDeleted" msprop:Generator_RowDeletingName="ActividadesUsuarioRowDeleting" msprop:Generator_RowEvArgName="ActividadesUsuarioRowChangeEvent" msprop:Generator_TablePropName="ActividadesUsuario" msprop:Generator_RowChangedName="ActividadesUsuarioRowChanged" msprop:Generator_UserTableName="ActividadesUsuario" msprop:Generator_RowChangingName="ActividadesUsuarioRowChanging" msprop:Generator_TableClassName="ActividadesUsuarioDataTable" msprop:Generator_TableVarName="tableActividadesUsuario">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Usuario" msprop:Generator_UserColumnName="Usuario" msprop:Generator_ColumnPropNameInTable="UsuarioColumn" msprop:Generator_ColumnPropNameInRow="Usuario" msprop:Generator_ColumnVarNameInTable="columnUsuario" type="xs:string" minOccurs="0" />
+              <xs:element name="Fecha" msprop:Generator_UserColumnName="Fecha" msprop:Generator_ColumnPropNameInTable="FechaColumn" msprop:Generator_ColumnPropNameInRow="Fecha" msprop:Generator_ColumnVarNameInTable="columnFecha" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="TipoActividad" msprop:Generator_UserColumnName="TipoActividad" msprop:Generator_ColumnPropNameInTable="TipoActividadColumn" msprop:Generator_ColumnPropNameInRow="TipoActividad" msprop:Generator_ColumnVarNameInTable="columnTipoActividad" type="xs:string" minOccurs="0" />
+              <xs:element name="Observaciones" msprop:Generator_UserColumnName="Observaciones" msprop:Generator_ColumnPropNameInTable="ObservacionesColumn" msprop:Generator_ColumnPropNameInRow="Observaciones" msprop:Generator_ColumnVarNameInTable="columnObservaciones" type="xs:string" minOccurs="0" />
+              <xs:element name="Articulo" msprop:Generator_UserColumnName="Articulo" msprop:Generator_ColumnPropNameInTable="ArticuloColumn" msprop:Generator_ColumnPropNameInRow="Articulo" msprop:Generator_ColumnVarNameInTable="columnArticulo" type="xs:string" minOccurs="0" />
+              <xs:element name="Cantidad" msprop:Generator_UserColumnName="Cantidad" msprop:Generator_ColumnPropNameInTable="CantidadColumn" msprop:Generator_ColumnPropNameInRow="Cantidad" msprop:Generator_ColumnVarNameInTable="columnCantidad" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ConfiguracionEmpresa" msprop:Generator_RowEvHandlerName="ConfiguracionEmpresaRowChangeEventHandler" msprop:Generator_RowDeletedName="ConfiguracionEmpresaRowDeleted" msprop:Generator_RowDeletingName="ConfiguracionEmpresaRowDeleting" msprop:Generator_RowEvArgName="ConfiguracionEmpresaRowChangeEvent" msprop:Generator_TablePropName="ConfiguracionEmpresa" msprop:Generator_RowChangedName="ConfiguracionEmpresaRowChanged" msprop:Generator_RowChangingName="ConfiguracionEmpresaRowChanging" msprop:Generator_TableClassName="ConfiguracionEmpresaDataTable" msprop:Generator_RowClassName="ConfiguracionEmpresaRow" msprop:Generator_TableVarName="tableConfiguracionEmpresa" msprop:Generator_UserTableName="ConfiguracionEmpresa">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Logo" msprop:Generator_ColumnPropNameInRow="Logo" msprop:Generator_ColumnPropNameInTable="LogoColumn" msprop:Generator_ColumnVarNameInTable="columnLogo" msprop:Generator_UserColumnName="Logo" type="xs:base64Binary" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

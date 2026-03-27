@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DsDiagnosticosPorPeriodo" targetNamespace="http://tempuri.org/DsDiagnosticosPorPeriodo.xsd" xmlns:mstns="http://tempuri.org/DsDiagnosticosPorPeriodo.xsd" xmlns="http://tempuri.org/DsDiagnosticosPorPeriodo.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DsDiagnosticosPorPeriodo" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="DsDiagnosticosPorPeriodo" msprop:Generator_DataSetName="DsDiagnosticosPorPeriodo">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Diagnosticos" msprop:Generator_RowEvHandlerName="DiagnosticosRowChangeEventHandler" msprop:Generator_RowDeletedName="DiagnosticosRowDeleted" msprop:Generator_RowDeletingName="DiagnosticosRowDeleting" msprop:Generator_RowEvArgName="DiagnosticosRowChangeEvent" msprop:Generator_TablePropName="Diagnosticos" msprop:Generator_RowChangedName="DiagnosticosRowChanged" msprop:Generator_RowChangingName="DiagnosticosRowChanging" msprop:Generator_TableClassName="DiagnosticosDataTable" msprop:Generator_RowClassName="DiagnosticosRow" msprop:Generator_TableVarName="tableDiagnosticos" msprop:Generator_UserTableName="Diagnosticos">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="FechaDiagnostico" msprop:Generator_ColumnPropNameInRow="FechaDiagnostico" msprop:Generator_ColumnPropNameInTable="FechaDiagnosticoColumn" msprop:Generator_ColumnVarNameInTable="columnFechaDiagnostico" msprop:Generator_UserColumnName="FechaDiagnostico" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Especie" msprop:Generator_ColumnPropNameInRow="Especie" msprop:Generator_ColumnPropNameInTable="EspecieColumn" msprop:Generator_ColumnVarNameInTable="columnEspecie" msprop:Generator_UserColumnName="Especie" type="xs:string" minOccurs="0" />
+              <xs:element name="Raza" msprop:Generator_ColumnPropNameInRow="Raza" msprop:Generator_ColumnPropNameInTable="RazaColumn" msprop:Generator_ColumnVarNameInTable="columnRaza" msprop:Generator_UserColumnName="Raza" type="xs:string" minOccurs="0" />
+              <xs:element name="AnimalID" msprop:Generator_ColumnPropNameInRow="AnimalID" msprop:Generator_ColumnPropNameInTable="AnimalIDColumn" msprop:Generator_ColumnVarNameInTable="columnAnimalID" msprop:Generator_UserColumnName="AnimalID" type="xs:int" minOccurs="0" />
+              <xs:element name="TipoDiagnostico" msprop:Generator_ColumnPropNameInRow="TipoDiagnostico" msprop:Generator_ColumnPropNameInTable="TipoDiagnosticoColumn" msprop:Generator_ColumnVarNameInTable="columnTipoDiagnostico" msprop:Generator_UserColumnName="TipoDiagnostico" type="xs:string" minOccurs="0" />
+              <xs:element name="CondicionAnimal" msprop:Generator_ColumnPropNameInRow="CondicionAnimal" msprop:Generator_ColumnPropNameInTable="CondicionAnimalColumn" msprop:Generator_ColumnVarNameInTable="columnCondicionAnimal" msprop:Generator_UserColumnName="CondicionAnimal" type="xs:string" minOccurs="0" />
+              <xs:element name="EnfermedadDetectada" msprop:Generator_ColumnPropNameInRow="EnfermedadDetectada" msprop:Generator_ColumnPropNameInTable="EnfermedadDetectadaColumn" msprop:Generator_ColumnVarNameInTable="columnEnfermedadDetectada" msprop:Generator_UserColumnName="EnfermedadDetectada" type="xs:string" minOccurs="0" />
+              <xs:element name="UsuarioDiagnostico" msprop:Generator_ColumnPropNameInRow="UsuarioDiagnostico" msprop:Generator_ColumnPropNameInTable="UsuarioDiagnosticoColumn" msprop:Generator_ColumnVarNameInTable="columnUsuarioDiagnostico" msprop:Generator_UserColumnName="UsuarioDiagnostico" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
